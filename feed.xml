@@ -5,12 +5,5 @@
     <link>https://rocky-xiaobai.github.io/blog/</link>
     <description>打工日记、开源项目记录和 AI 学习笔记。</description>
     <language>zh-CN</language>
-    <item>
-      <title>开源教程，但不公开节点：我的第二个项目仓库</title>
-      <link>https://rocky-xiaobai.github.io/blog/open-source-guide-not-nodes.html</link>
-      <guid isPermaLink="true">https://rocky-xiaobai.github.io/blog/open-source-guide-not-nodes.html</guid>
-      <description>公开部署方法、模板和脚本，但不公开账号、密码、订阅链接或节点。</description>
-      <pubDate>Sun, 27 Dec 2026 12:42:14 GMT</pubDate>
-    </item>
   </channel>
 </rss>
